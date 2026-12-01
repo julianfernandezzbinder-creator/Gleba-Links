@@ -1,12 +1,60 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-display: "FFF Acid Grotesk", system-ui, sans-serif;
   --font-body: "Montserrat", system-ui, sans-serif;
   --color-gleba-bg: #111111;
   --color-gleba-blue: #2b3bff;
   --color-gleba-pink: #ff2d6b;
   --color-gleba-orange: #ffa020;
+}
+
+@font-face {
+  font-family: "FFF Acid Grotesk";
+  src: url("/fonts/FFF-AcidGrotesk-UltraLight-TRIAL.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "FFF Acid Grotesk";
+  src: url("/fonts/FFF-AcidGrotesk-ExtraLight-TRIAL.otf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "FFF Acid Grotesk";
+  src: url("/fonts/FFF-AcidGrotesk-Light-TRIAL.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "FFF Acid Grotesk";
+  src: url("/fonts/FFF-AcidGrotesk-Normal-TRIAL.otf") format("opentype");
+  font-weight: 350;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "FFF Acid Grotesk";
+  src: url("/fonts/FFF-AcidGrotesk-Regular-TRIAL.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "FFF Acid Grotesk";
+  src: url("/fonts/FFF-AcidGrotesk-Medium-TRIAL.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
 }
 
 html,
