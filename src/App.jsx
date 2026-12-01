@@ -45,10 +45,10 @@ const icons = {
 
 const links = [
   { id: 'web', label: 'gleba.ar', href: 'https://gleba.ar', name: 'Sitio web' },
-  {
+    {
     id: 'instagram',
-    label: 'estudio.gleba_',
-    href: 'https://www.instagram.com/estudio.gleba_/',
+    label: 'estudio.gleba',
+    href: 'https://www.instagram.com/estudio.gleba/',
     name: 'Instagram',
   },
   {
@@ -59,8 +59,8 @@ const links = [
   },
   {
     id: 'facebook',
-    label: 'estudio.gleba_',
-    href: 'https://www.facebook.com/estudio.gleba_',
+    label: 'Estudio Gleba',
+    href: 'https://www.facebook.com/profile.php?id=61597175966357',
     name: 'Facebook',
   },
 ]
