@@ -1,0 +1,79 @@
+.intro {
+  --t0: 2.3s;
+  --ease-pop: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.splash {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  background: var(--color-gleba-bg, #111111);
+  animation: splashOut 0.5s ease 2.05s forwards;
+}
+.logo-wrap {
+  animation: logoOut 0.45s cubic-bezier(0.5, 0, 0.75, 0) 1.85s forwards;
+}
+.logo {
+  display: block;
+  width: min(46vw, 220px);
+  height: auto;
+  animation: pop 0.85s var(--ease-pop) 0.15s both;
+}
+
+.mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+}
+.mask > span {
+  display: block;
+}
+
+.intro .mask > span {
+  animation: rise 0.8s var(--ease-out) calc(var(--t0) + var(--i) * 0.14s) backwards;
+}
+.intro .rule {
+  animation: draw 0.7s var(--ease-out) calc(var(--t0) + 0.45s) backwards;
+}
+.intro li {
+  --d: calc(var(--t0) + 0.7s + var(--n) * 0.2s);
+}
+.intro .ico {
+  animation: pop 0.55s var(--ease-pop) var(--d) backwards;
+}
+.intro .pill {
+  animation: unfold 0.6s var(--ease-out) calc(var(--d) + 0.22s) backwards;
+}
+.intro .pill-label {
+  animation: fade 0.4s ease calc(var(--d) + 0.5s) backwards;
+}
+
+@keyframes pop {
+  from { opacity: 0; transform: scale(0.4); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@keyframes logoOut {
+  to { opacity: 0; transform: scale(1.25) translateY(-10px); }
+}
+@keyframes splashOut {
+  to { opacity: 0; visibility: hidden; }
+}
+@keyframes rise {
+  from { transform: translateY(110%); }
+  to   { transform: none; }
+}
+@keyframes draw {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+@keyframes unfold {
+  from { clip-path: inset(0 100% 0 0); }
+  to   { clip-path: inset(0 0 0 0); }
+}
+@keyframes fade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}

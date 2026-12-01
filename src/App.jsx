@@ -1,3 +1,7 @@
+import { useState } from 'react'
+import logo from './assets/logo.svg'
+import './intro.css'
+
 const gradient = 'bg-gradient-to-r from-gleba-blue via-gleba-pink to-gleba-orange'
 
 const Icon = ({ children }) => (
@@ -66,40 +70,62 @@ const links = [
 ]
 
 export default function App() {
+  const [mostrarSplash, setMostrarSplash] = useState(true)
+
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center px-6 py-16">
-      <h1 className="max-w-xs text-center font-display text-[2rem] font-normal leading-tight sm:max-w-sm sm:text-4xl">
-        Puedes seguirnos en nuestras redes
-      </h1>
+    <div className="intro">
+      {mostrarSplash && (
+        <div
+          className="splash"
+          aria-hidden="true"
+          onAnimationEnd={(e) => {
+            if (e.animationName === 'splashOut') setMostrarSplash(false)
+          }}
+        >
+          <div className="logo-wrap">
+            <img src={logo} alt="" className="logo" />
+          </div>
+        </div>
+      )}
 
-      <div className={`mt-5 h-[2px] w-36 rounded-full ${gradient}`} />
+      <main className="flex min-h-screen flex-col items-center justify-center px-6 py-16">
+        <h1 className="text-center font-display text-[2rem] font-normal leading-tight sm:text-4xl">
+          <span className="mask">
+            <span style={{ '--i': 0 }}>Puedes seguirnos en</span>
+          </span>
+          <span className="mask">
+            <span style={{ '--i': 1 }}>nuestras redes</span>
+          </span>
+        </h1>
 
-      <ul className="mt-12 flex flex-col gap-5">
-        {links.map(({ id, label, href, name }) => (
-          <li key={id}>
-            <a
-              href={href}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`${name}: ${label}`}
-              className="group flex items-center gap-4"
-            >
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white text-black transition-transform duration-200 group-hover:scale-110">
-                {icons[id]}
-              </span>
+        <div className={`rule mt-5 h-[2px] w-36 rounded-full ${gradient}`} />
 
-              {/* borde con degradé */}
-              <span
-                className={`rounded-lg p-[1.5px] transition-[filter,transform] duration-200 group-hover:brightness-125 group-active:scale-95 ${gradient}`}
+        <ul className="mt-12 flex flex-col gap-5">
+          {links.map(({ id, label, href, name }, n) => (
+            <li key={id} style={{ '--n': n }}>
+              <a
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${name}: ${label}`}
+                className="group flex items-center gap-4"
               >
-                <span className="block min-w-[10.5rem] rounded-[calc(0.5rem-1.5px)] bg-gleba-bg px-3 py-[5px] text-[15px] font-bold leading-[1.4]">
-                  {label}
+                <span className="ico flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white text-black transition-transform duration-200 group-hover:scale-110">
+                  {icons[id]}
                 </span>
-              </span>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </main>
+
+                <span
+                  className={`pill rounded-lg p-[1.5px] transition-[filter,transform] duration-200 group-hover:brightness-125 group-active:scale-95 ${gradient}`}
+                >
+                  <span className="pill-label block min-w-[10.5rem] rounded-[calc(0.5rem-1.5px)] bg-gleba-bg px-3 py-[5px] text-[15px] font-medium leading-[1.4]">
+                    {label}
+                  </span>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </main>
+    </div>
   )
 }
