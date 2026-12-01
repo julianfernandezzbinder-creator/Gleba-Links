@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Montserrat", system-ui, sans-serif;
+  --color-gleba-bg: #111111;
+  --color-gleba-blue: #2b3bff;
+  --color-gleba-pink: #ff2d6b;
+  --color-gleba-orange: #ffa020;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-gleba-bg);
+  color: #fff;
+  font-family: var(--font-body);
+}
