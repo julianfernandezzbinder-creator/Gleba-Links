@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import logo from './assets/logo.svg'
 import './intro.css'
+import WaveBackground from './components/WaveBackground'
 
 const gradient = 'bg-gradient-to-r from-gleba-blue via-gleba-pink to-gleba-orange'
 
@@ -74,6 +75,8 @@ export default function App() {
 
   return (
     <div className="intro">
+      <WaveBackground />
+
       {mostrarSplash && (
         <div
           className="splash"

@@ -1,0 +1,27 @@
+.wave-line {
+  animation: waveDrift 4s ease-in-out infinite alternate;
+  animation-delay: calc(var(--k) / var(--n) * -8s);
+}
+
+@keyframes waveDrift {
+  from { transform: translate(-12px, -16px); }
+  to   { transform: translate(12px, 16px); }
+}
+
+.wave-set {
+  animation: waveSwap 20s ease-in-out infinite;
+}
+.wave-set + .wave-set {
+  animation-delay: -10s;
+}
+
+@keyframes waveSwap {
+  0%, 40%  { opacity: 1; }
+  50%, 90% { opacity: 0; }
+  100%     { opacity: 1; }
+}
+
+.intro .waves-layer {
+  animation: fade 1.6s ease var(--t0) backwards;
+}
+
