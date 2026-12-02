@@ -91,7 +91,7 @@ export default function App() {
         </div>
       )}
 
-      <main className="flex min-h-screen flex-col items-center justify-center px-6 py-16">
+      <main className="flex min-h-dvh flex-col items-center justify-center px-6 py-16">
         <h1 className="text-center font-display text-[2rem] font-normal leading-tight sm:text-4xl">
           <span className="mask">
             <span style={{ '--i': 0 }}>Puedes seguirnos en</span>

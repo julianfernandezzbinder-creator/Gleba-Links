@@ -30,7 +30,7 @@ const SETS = [
 
 const POSICIONES = [
   'top-0 -left-[35%] w-[170%] sm:left-0 sm:w-[min(100%,900px)]',
-  'hidden sm:block bottom-0 right-0 w-[min(100%,900px)]',
+  'bottom-0 -right-[35%] w-[170%] sm:right-0 sm:w-[min(100%,900px)]',
 ]
 
 export default function WaveBackground() {
