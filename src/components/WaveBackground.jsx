@@ -69,7 +69,7 @@ export default function WaveBackground() {
                   {data.lines.map((l, k) => (
                     <path
                       key={k}
-                      className="wave-line"
+                      className={`wave-line${k % 2 ? ' wave-line--extra' : ''}`}
                       style={{ '--k': k }}
                       d={l.d}
                       stroke={`url(#${id})`}
