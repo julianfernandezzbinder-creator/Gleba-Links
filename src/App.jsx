@@ -58,7 +58,7 @@ const links = [
   },
   {
     id: 'whatsapp',
-    label: '+54 11 6473-9883',
+    label: 'WhatsApp',
     href: 'https://wa.me/5491164739883',
     name: 'WhatsApp',
   },
