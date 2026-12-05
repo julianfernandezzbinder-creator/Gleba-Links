@@ -33,7 +33,7 @@
 }
 
 .intro .mask > span {
-  animation: rise 0.8s var(--ease-out) calc(var(--t0) + var(--i) * 0.14s) backwards;
+  animation: rise 0.8s var(--ease-out) calc(var(--t0) + 0.2s + var(--i) * 0.14s) backwards;
 }
 .intro .rule {
   animation: draw 0.7s var(--ease-out) calc(var(--t0) + 0.45s) backwards;
@@ -76,4 +76,13 @@
 @keyframes fade {
   from { opacity: 0; }
   to   { opacity: 1; }
+}
+
+.intro .page-logo {
+  animation: fadeUp 0.8s var(--ease-out) var(--t0) backwards;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: none; }
 }

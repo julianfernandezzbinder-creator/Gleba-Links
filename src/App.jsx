@@ -92,6 +92,13 @@ export default function App() {
       )}
 
       <main className="flex min-h-dvh flex-col items-center justify-center px-6 py-16">
+        
+        <img
+          src={logo}
+          alt="Estudio Gleba"
+          className="page-logo relative -top-4 mb-5 h-auto w-20 sm:-top-6 sm:mb-6 sm:w-24"
+        />
+
         <h1 className="text-center font-display text-[2rem] font-normal leading-tight sm:text-4xl">
           <span className="mask">
             <span style={{ '--i': 0 }}>Puedes seguirnos en</span>
